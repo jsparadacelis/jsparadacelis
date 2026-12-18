@@ -3,15 +3,8 @@
 <div align="center">
 </div>
 <br>
-Hey👋 This is Sebastian from Bogotá, Colombia 🇨🇴 currently living in Valencia, Spain since October, 2024. For about 7 years I've worked for companies related to fintech, e-commerce, and logistics in roles like Backend Engineer and Data Engineer. Here I share some of my experiments in Software Design and Machine Learning.
+👷
 <br>
-<br>
-<h2> I usually play with </h2>
-
-- :computer: Python
-- :earth_americas: Flask, FastAPI, Django.
-- :microscope: Scikit-Learn, Pytorch, Pandas.
-
 <h2> Let's talk! </h2>
 <div>
 
